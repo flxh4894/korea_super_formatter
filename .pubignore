@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+.dart_tool/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Test coverage
+coverage/
+
+# Misc
+*.log
+.DS_Store
